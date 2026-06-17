@@ -1,0 +1,6 @@
+{
+  "name": "Graciliano Ramos & Dostoiévski",
+  "description": "Uma exploração literária detalhada sobre Graciliano Ramos: sua vida, personalidade austera, como era visto e sua profunda comparação estilística e temática com Fiódor Dostoiévski, acompanhado de um quiz interativo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
